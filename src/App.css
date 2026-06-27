@@ -1,0 +1,105 @@
+:root {
+  --pal-blue: #00AEEF;
+  --pal-yellow: #FFCC00;
+  --pal-dark: #1a1a1a;
+  --pal-dark-glass: rgba(26, 26, 26, 0.85);
+  --pal-text: #ffffff;
+  --pal-text-muted: #aaaaaa;
+  
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  
+  color-scheme: dark;
+  color: var(--pal-text);
+  background-color: var(--pal-dark);
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://store-images.s-microsoft.com/image/apps.58742.14323631988164319.4a36f7eb-3b2d-487a-9a99-5285741f237f.48777174-8b63-4a8e-a228-567c94447783?mode=scale&q=90&h=1080&w=1920'); /* Placeholder Palworld background */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+#root {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.card {
+  background: var(--pal-dark-glass);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 2em;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.5);
+  border-color: var(--pal-blue);
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  color: var(--pal-yellow);
+  text-shadow: 2px 2px 0 #000;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--pal-blue);
+  color: white;
+  cursor: pointer;
+  transition: border-color 0.25s, background-color 0.25s;
+}
+
+button:hover {
+  background-color: #008ec2;
+}
+
+button:disabled {
+    background-color: #555;
+    cursor: not-allowed;
+}
+
+.btn-danger {
+    background-color: #ff4444;
+}
+.btn-danger:hover {
+    background-color: #cc0000;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.metric-value {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: var(--pal-blue);
+}
+
+.metric-label {
+    color: var(--pal-text-muted);
+}
